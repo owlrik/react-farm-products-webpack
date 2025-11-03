@@ -1,8 +1,9 @@
 import React, { useState } from "react";
-import Title, { TitleSize } from "../../ui/title/title";
-import Button from "../../ui/button/button";
-// import CheckboxButton from "../../ui/checkbox-button/checkbox-button";
-import { Input } from "../../styled";
+
+import { Input } from "/src/components/styled";
+import Title, { TitleSize } from "/src/components/ui/title/title";
+import Button from "/src/components/ui/button/button";
+
 import {
   Panel,
   BuyPanel,

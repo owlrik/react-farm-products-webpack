@@ -1,4 +1,5 @@
 import React from "react";
+
 import { StyledPrice, Text, Value } from "./styles";
 
 const formatPrice = (value) => {

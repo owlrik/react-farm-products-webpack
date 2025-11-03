@@ -1,7 +1,8 @@
 import styled from "styled-components";
-import { Img } from "../../styled";
-import Title from "../title/title";
-import Label from "../label/label";
+
+import { Img } from "/src/components/styled";
+import Title from "/src/components/ui/title/title";
+import Label from "/src/components/ui/label/label";
 
 const StyledProductCard = styled.div`
   box-sizing: border-box;

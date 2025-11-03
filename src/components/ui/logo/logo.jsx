@@ -1,8 +1,10 @@
 import React from "react";
-import { ReactComponent as LogoImage } from "../../../assets/logo.svg";
-import { StyledLogo, StyledLogoMainPage, Text } from "./styles";
 import { useLocation } from "react-router-dom";
-import { AppRoute } from "../../utils/const";
+
+import { AppRoute } from "/src/components/utils/const";
+import LogoImage from "/src/assets/logo.cmp.svg";
+
+import { StyledLogo, StyledLogoMainPage, Text } from "./styles";
 
 function Logo() {
   const { pathname } = useLocation();

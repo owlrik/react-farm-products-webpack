@@ -3,7 +3,7 @@ import styled from "styled-components";
 const SpecList = styled.dl`
   display: flex;
   flex-direction: column;
-  gap 8px;
+  gap: 8px;
 `;
 
 const SpecTitle = styled.dt`

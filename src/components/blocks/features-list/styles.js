@@ -1,5 +1,6 @@
 import styled from "styled-components";
-import { Ul } from "../../styled";
+
+import { Ul } from "/src/components/styled";
 
 const StyledFeaturesList = styled(Ul)`
   display: flex;

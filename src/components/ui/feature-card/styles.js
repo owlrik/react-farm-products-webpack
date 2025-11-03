@@ -1,5 +1,6 @@
 import styled from "styled-components";
-import { Img, P } from "../../styled";
+
+import { Img, P } from "/src/components/styled";
 
 const StyledFeatureCard = styled.div`
   box-sizing: border-box;

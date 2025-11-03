@@ -1,5 +1,6 @@
 import styled from "styled-components";
-import Button from "../../ui/button/button";
+
+import Button from "/src/components/ui/button/button";
 
 const StyledButton = styled(Button)`
   display: inline-block;

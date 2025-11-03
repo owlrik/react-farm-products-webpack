@@ -1,6 +1,8 @@
 import React from "react";
+
+import SafeHtml from "/src/components/utils/safe-html/safe-html";
+
 import { SpecList, SpecTitle, SpecValue } from "./styles";
-import SafeHtml from "../../utils/safe-html/safe-html";
 
 function OptionList({ list = [], delimeter = ": " }) {
   return list.length > 0 ? (

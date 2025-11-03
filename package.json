@@ -1,26 +1,72 @@
 {
-  "name": "react",
+  "name": "react-farm-products-webpack",
   "version": "1.0.0",
-  "description": "",
-  "keywords": [],
-  "main": "src/index.tsx",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "build": "webpack -p --mode production",
+    "start": "webpack server --mode development",
+    "eslint": "eslint --ext .js,.jsx ./src/",
+    "csslint": "stylelint './src/**/*.(js|jsx)'"
+  },
+  "eslintConfig": {
+    "extends": [
+      "eslint:recommended",
+      "plugin:react/recommended",
+      "htmlacademy/react"
+    ],
+    "rules": {
+      "react/prop-types": "off"
+    },
+    "parser": "babel-eslint",
+    "env": {
+      "browser": true
+    },
+    "settings": {
+      "react": {
+        "version": "19.1.0"
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/owlrik/react-farm-products-webpack.git"
+  },
   "dependencies": {
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-scripts": "^5.0.0"
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-router-dom": "7.9.1",
+    "styled-components": "5.3.1",
+    "swiper": "11.2.10"
   },
   "devDependencies": {
-    "@types/react": "19.0.0",
-    "@types/react-dom": "19.0.0",
-    "loader-utils": "3.2.1",
-    "styled-components": "5.3.1",
-    "typescript": "5.7.2"
+    "@babel/core": "7.27.4",
+    "@babel/plugin-syntax-jsx": "7.27.1",
+    "@babel/preset-env": "7.27.2",
+    "@babel/preset-react": "7.27.1",
+    "@svgr/cli": "5.5.0",
+    "@svgr/webpack": "5.5.0",
+    "babel-eslint": "10.1.0",
+    "babel-loader": "8.4.1",
+    "css-loader": "6.11.0",
+    "eslint": "8.57.1",
+    "eslint-config-htmlacademy": "10.0.1",
+    "eslint-plugin-react": "7.37.5",
+    "file-loader": "6.2.0",
+    "html-webpack-plugin": "5.6.3",
+    "style-loader": "3.3.4",
+    "stylelint": "13.13.1",
+    "stylelint-config-htmlacademy": "1.1.5",
+    "stylelint-config-styled-components": "0.1.1",
+    "stylelint-processor-styled-components": "1.10.0",
+    "webpack": "5.99.9",
+    "webpack-cli": "5.1.4",
+    "webpack-dev-server": "4.15.2"
   },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
-  },
-  "browserslist": [">0.2%", "not dead", "not ie <= 11", "not op_mini all"]
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not ie <= 11",
+    "not op_mini all"
+  ]
 }

@@ -1,5 +1,7 @@
 import React from "react";
-import FeatureCard from "../../ui/feature-card/feature-card";
+
+import FeatureCard from "/src/components/ui/feature-card/feature-card";
+
 import { StyledFeaturesList } from "./styles";
 
 function FeaturesList({ features }) {

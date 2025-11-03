@@ -1,8 +1,10 @@
 import React from "react";
-import Button from "../../ui/button/button";
-import { AppRoute } from "../../utils/const";
-import { StyledButton } from "./styles";
 import { useLocation } from "react-router-dom";
+
+import Button from "/src/components/ui/button/button";
+import { AppRoute } from "/src/components/utils/const";
+
+import { StyledButton } from "./styles";
 
 const buttons = [
   {

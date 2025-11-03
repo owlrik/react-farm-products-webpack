@@ -1,7 +1,9 @@
 import React, { useState, useRef } from "react";
+
+import CatalogForm from "/src/components/blocks/catalog-form/catalog-form";
+import CatalogList from "/src/components/blocks/catalog-list/catalog-list";
+
 import { StyledSection, ContentInner } from "./styles";
-import CatalogForm from "../catalog-form/catalog-form";
-import CatalogList from "../catalog-list/catalog-list";
 
 function Catalog({ products }) {
   const [selectedProductIds, setSelectedProductIds] = useState([]);

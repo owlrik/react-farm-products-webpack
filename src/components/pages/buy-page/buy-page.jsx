@@ -1,5 +1,6 @@
 import React from "react";
-import Catalog from "../../blocks/catalog/catalog";
+
+import Catalog from "/src/components/blocks/catalog/catalog";
 
 function BuyPage({ products }) {
   return <Catalog products={products} />;

@@ -1,6 +1,7 @@
 import React from "react";
 import styled from "styled-components";
-import { VisuallyHiddenInput } from "../../styled";
+
+import { VisuallyHiddenInput } from "/src/components/styled";
 
 const Label = styled.label`
   display: block;

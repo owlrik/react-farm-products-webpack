@@ -1,11 +1,11 @@
 import React, { forwardRef } from "react";
-import { StyledSwiper, StyledSwiperSlide } from "./styles";
-import ProductCard from "../../ui/product-card/product-card";
-
+import { Mousewheel, Scrollbar } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/scrollbar";
 
-import { Mousewheel, Scrollbar } from "swiper/modules";
+import ProductCard from "/src/components/ui/product-card/product-card";
+
+import { StyledSwiper, StyledSwiperSlide } from "./styles";
 
 const CatalogList = forwardRef(({ products, onSwiperInit }, ref) => {
   return products?.length ? (
