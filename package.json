@@ -9,25 +9,6 @@
     "eslint": "eslint --ext .js,.jsx ./src/",
     "csslint": "stylelint './src/**/*.(js|jsx)'"
   },
-  "eslintConfig": {
-    "extends": [
-      "eslint:recommended",
-      "plugin:react/recommended",
-      "htmlacademy/react"
-    ],
-    "rules": {
-      "react/prop-types": "off"
-    },
-    "parser": "babel-eslint",
-    "env": {
-      "browser": true
-    },
-    "settings": {
-      "react": {
-        "version": "19.1.0"
-      }
-    }
-  },
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/owlrik/react-farm-products-webpack.git"
@@ -41,12 +22,12 @@
   },
   "devDependencies": {
     "@babel/core": "7.27.4",
+    "@babel/eslint-parser": "7.28.5",
     "@babel/plugin-syntax-jsx": "7.27.1",
     "@babel/preset-env": "7.27.2",
     "@babel/preset-react": "7.27.1",
     "@svgr/cli": "5.5.0",
     "@svgr/webpack": "5.5.0",
-    "babel-eslint": "10.1.0",
     "babel-loader": "8.4.1",
     "css-loader": "6.11.0",
     "eslint": "8.57.1",
