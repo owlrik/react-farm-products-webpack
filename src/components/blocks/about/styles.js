@@ -1,8 +1,8 @@
 import styled from "styled-components";
 
-import { Section } from "/src/components/styled";
+import { Section } from "src/components/styled";
 
-import aboutImage from "/src/assets/about.svg";
+import aboutImage from "src/assets/about.svg";
 
 const Paragraph = styled.p`
   box-sizing: border-box;

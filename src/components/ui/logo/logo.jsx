@@ -1,8 +1,8 @@
 import React from "react";
 import { useLocation } from "react-router-dom";
 
-import { AppRoute } from "/src/components/utils/const";
-import LogoImage from "/src/assets/logo.cmp.svg";
+import { AppRoute } from "src/components/utils/const";
+import LogoImage from "src/assets/logo.cmp.svg";
 
 import { StyledLogo, StyledLogoMainPage, Text } from "./styles";
 

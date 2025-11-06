@@ -1,9 +1,9 @@
 import styled, { css } from "styled-components";
 
-import { P } from "/src/components/styled";
-import Title from "/src/components/ui/title/title";
+import { P } from "src/components/styled";
+import Title from "src/components/ui/title/title";
 
-import checkImage from "/src/assets/check.svg";
+import checkImage from "src/assets/check.svg";
 
 const Panel = styled.div`
   padding: 24px 16px 28px 20px;

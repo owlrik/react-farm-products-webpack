@@ -1,7 +1,7 @@
 import React, { useState, useRef } from "react";
 
-import CatalogForm from "/src/components/blocks/catalog-form/catalog-form";
-import CatalogList from "/src/components/blocks/catalog-list/catalog-list";
+import CatalogForm from "src/components/blocks/catalog-form/catalog-form";
+import CatalogList from "src/components/blocks/catalog-list/catalog-list";
 
 import { StyledSection, ContentInner } from "./styles";
 

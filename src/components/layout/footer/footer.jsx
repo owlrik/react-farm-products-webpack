@@ -1,6 +1,6 @@
 import React from "react";
 
-import Logo from "/src/components/ui/logo/logo";
+import Logo from "src/components/ui/logo/logo";
 
 import { StyledFooter, Copyright } from "./styles";
 

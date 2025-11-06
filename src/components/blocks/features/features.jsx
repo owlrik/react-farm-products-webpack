@@ -1,8 +1,8 @@
 import React from "react";
 
-import { AppRoute } from "/src/components/utils/const";
-import Button from "/src/components/ui/button/button";
-import Title, { TitleSize } from "/src/components/ui/title/title";
+import { AppRoute } from "src/components/utils/const";
+import Button from "src/components/ui/button/button";
+import Title, { TitleSize } from "src/components/ui/title/title";
 import FeaturesList from "../features-list/features-list";
 
 import { ContentWrapper, ListWrapper } from "./styles";

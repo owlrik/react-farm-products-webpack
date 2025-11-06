@@ -1,6 +1,6 @@
 import React from "react";
 
-import SafeHtml from "/src/components/utils/safe-html/safe-html";
+import SafeHtml from "src/components/utils/safe-html/safe-html";
 
 import { SpecList, SpecTitle, SpecValue } from "./styles";
 

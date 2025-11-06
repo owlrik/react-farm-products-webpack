@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 
-import { Input } from "/src/components/styled";
-import Title, { TitleSize } from "/src/components/ui/title/title";
-import Button from "/src/components/ui/button/button";
+import { Input } from "src/components/styled";
+import Title, { TitleSize } from "src/components/ui/title/title";
+import Button from "src/components/ui/button/button";
 
 import {
   Panel,

@@ -1,9 +1,9 @@
 import React from "react";
 
-import SafeHtml from "/src/components/utils/safe-html/safe-html";
-import { TitleSize } from "/src/components/ui/title/title";
-import Tabs from "/src/components/ui/tabs/tabs";
-import OptionList from "/src/components/ui/option-list/option-list";
+import SafeHtml from "src/components/utils/safe-html/safe-html";
+import { TitleSize } from "src/components/ui/title/title";
+import Tabs from "src/components/ui/tabs/tabs";
+import OptionList from "src/components/ui/option-list/option-list";
 
 import {
   StyledProductCard,

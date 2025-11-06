@@ -3,7 +3,7 @@ import { Mousewheel, Scrollbar } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/scrollbar";
 
-import ProductCard from "/src/components/ui/product-card/product-card";
+import ProductCard from "src/components/ui/product-card/product-card";
 
 import { StyledSwiper, StyledSwiperSlide } from "./styles";
 
